@@ -1,6 +1,5 @@
 import streamlit as st
 
-st.title('MBTI 판독기')
 
 st.title("🔮 MBTI 판독기")
 
